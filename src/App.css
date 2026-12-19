@@ -1,0 +1,28 @@
+.todos-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #ccc;
+  margin: 20px;
+}
+.todos {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  padding: 10px;
+  margin: 10px;
+}
+.button-cls {
+  padding: 10px 50px;
+  margin: 30px;
+  background-color: blue;
+  text-align: center;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+}
+.error-message {
+  color: red;
+  font-size: 14px;
+}
